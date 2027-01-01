@@ -1,0 +1,23 @@
+# `/socials`
+
+Shows XGC social media links.
+
+**Who can use it:** Everyone
+
+**Category:** Art and Community
+
+## Usage
+
+```
+/socials
+```
+
+This command has no options.
+
+## Details
+
+- The reply is private.
+
+---
+
+[All commands](README.md) · [Bot overview](https://github.com/Xieons-Gaming-Corner/Wiki/wiki/%23-Xieons_Gaming_Corner-%E2%80%90-XGC%27s-In-House-Discord-Bot)
