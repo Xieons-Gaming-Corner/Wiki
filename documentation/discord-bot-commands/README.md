@@ -126,7 +126,7 @@ One page for every slash command of the **Xieons Gaming Corner** bot (94 command
 | [`/monitor_channel`](monitor_channel.md) | Admin role | Watches a channel and tells you if it stays quiet. |
 | [`/backupchannel`](backupchannel.md) | Manage Channels permission | Saves the messages of a channel or thread to a text file. |
 | [`/cleanalerts_discord_channel`](cleanalerts_discord_channel.md) | DevOps or XGC Admins role, and named users | Clears the disconnection alerts channel below its pinned starting point. |
-| [`/pokemon_spawns_clean`](pokemon_spawns_clean.md) | Intended for staff | Cleans up the Pokémon Spawns channel below the starting message. |
+| [`/pokemon_spawns_clean`](pokemon_spawns_clean.md) | Everyone | Cleans up the Pokémon Spawns channel below the starting message. |
 | [`/admin_checklist`](admin_checklist.md) | Server Administrator or whitelisted staff | Views and updates the admin checklist. |
 | [`/listservertag`](listservertag.md) | Server Administrator permission | Lists members showing a given Discord server tag. |
 

@@ -2,7 +2,7 @@
 
 Cleans up the Pokémon Spawns channel below the starting message.
 
-**Who can use it:** Intended for staff
+**Who can use it:** Everyone
 
 **Category:** Roles and Server Management
 
